@@ -1,0 +1,10 @@
+FROM mariadb
+MAINTAINER Sander <mail@sandervanvugt.nl>
+
+# Add repo file
+ADD ./hosts /tmp/
+
+# Add environment variables
+
+ENV MYSQL_ROOT_PASSWORD=password
+ENV MYSQL_DATABASE=mydb
